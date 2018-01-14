@@ -5,7 +5,7 @@
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-------------|
 |id|int(10) unsigned|not null|pri|auto_increment|
-|title|varchar(30)|not null|uni||
+|title|varchar(30)|not null|||
 |created|date|not null|||
 
 ## todo_task
