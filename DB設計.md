@@ -17,7 +17,8 @@
 |id|int(10) unsigned|not null|pri|auto_increment|
 |title|varchar(30)|not null|||
 |status|varchar(1)|not null|||
-|created|date|not null|||
+|created|timestamp|not null|||
+|updated|timestamp|not null|||
 |limit_date|date|nullable|||
 
 ## relation_list_task
