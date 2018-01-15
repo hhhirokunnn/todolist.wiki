@@ -19,7 +19,7 @@
 |status|varchar(1)|not null|||
 |created|timestamp|not null|||
 |updated|timestamp|not null|||
-|limit_date|date|nullable|||
+|limit_date|date|not null|||
 
 ## relation_list_task
 
