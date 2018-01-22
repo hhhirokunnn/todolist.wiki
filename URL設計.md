@@ -30,28 +30,28 @@ GET    search
 ## リスト作成
 
 ```
-POST    /list/create
+POST    list/create
 ```
 リスト一覧画面にリダイレクト
 
 ## タスク作成
 
 ```
-POST    /task/create
+POST    task/create
 ```
 リストにひもづくタスク一覧画面にリダイレクト
 
 ## タスクステータス更新
 
 ```
-POST    /task/{taskID}/update
+POST    task/{taskID}/update
 ```
 リストにひもづくタスク一覧画面にリダイレクト
 
 ## タスク削除
 
 ```
-POST    /task/{taskID}/delete
+POST    task/{taskID}/delete
 ```
 リストにひもづくタスク一覧画面にリダイレクト
 
