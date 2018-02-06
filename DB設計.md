@@ -1,6 +1,6 @@
 ## todo_list
 
-### table of todo list
+### table of todo list utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-------------|
