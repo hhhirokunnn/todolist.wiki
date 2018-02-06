@@ -1,6 +1,8 @@
 ## todo_list
 
-### table of todo list utf8-mb4
+### table of todo list
+
+utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-------------|
@@ -11,6 +13,8 @@
 ## todo_task
 
 ### table of todo task
+
+utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
