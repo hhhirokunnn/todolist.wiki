@@ -2,7 +2,7 @@
 
 ### table of todo list
 
-utf8-mb4
+Definition : utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-------------|
@@ -14,7 +14,7 @@ utf8-mb4
 
 ### table of todo task
 
-utf8-mb4
+Definition : utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
@@ -29,7 +29,7 @@ utf8-mb4
 
 ### table of relationship of list and task
 
-utf8-mb4
+Definition : utf8-mb4
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
