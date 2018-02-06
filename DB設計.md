@@ -29,6 +29,8 @@ utf8-mb4
 
 ### table of relationship of list and task
 
+utf8-mb4
+
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
 |id|int(10) unsigned|not null|pri|auto_increment|
