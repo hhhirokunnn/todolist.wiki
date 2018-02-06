@@ -1,6 +1,6 @@
-## todo_list
+## table of todo list
 
-### table of todo list
+### todo_list
 
 Definition : utf8mb4
 
@@ -10,9 +10,9 @@ Definition : utf8mb4
 |title|varchar(30)|not null|uni||
 |created|date|not null|||
 
-## todo_task
+## table of todo task
 
-### table of todo task
+### todo_task
 
 Definition : utf8mb4
 
@@ -25,9 +25,9 @@ Definition : utf8mb4
 |updated|timestamp|not null|||
 |limit_date|date|not null|||
 
-## relation_list_task
+## table of relationship of list and task
 
-### table of relationship of list and task
+### relation_list_task
 
 Definition : utf8mb4
 
