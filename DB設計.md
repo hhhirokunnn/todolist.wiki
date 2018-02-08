@@ -2,7 +2,7 @@
 
 ### todo_list
 
-Definition : utf8mb4
+Definition : ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='TODOリスト'
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-------------|
@@ -14,7 +14,7 @@ Definition : utf8mb4
 
 ### todo_task
 
-Definition : utf8mb4
+Definition : ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='TODOタスク'
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
@@ -29,7 +29,7 @@ Definition : utf8mb4
 
 ### relation_list_task
 
-Definition : utf8mb4
+Definition : ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='リストとタスクの紐付け関係'
 
 | colum name | definition | null | key | remarks |
 |:-----------|:------------|:------|:----:|:-----------------|
